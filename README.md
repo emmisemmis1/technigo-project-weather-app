@@ -43,4 +43,4 @@ Another improvement would be to let the user search for a city instead of having
 I would also like to improve the visual indicators for different types of weather and continue working on the overall user experience.
 
 ## View it live
-(https://technigo-project-weather-app.emma-grundin-96.workers.dev/)
+https://technigo-project-weather-app.emma-grundin-96.workers.dev
