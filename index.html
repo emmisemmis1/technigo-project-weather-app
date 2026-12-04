@@ -4,10 +4,50 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Weather app</title>
-    <!-- Don't forget to link the CSS file here! -->
+    <link rel="stylesheet" type="text/css" href="../technigo-project-weather-app-main/style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
   </head>
   <body>
-    <h1>Weather app</h1>
-  <!-- Don't forget to connect the JavaScript file -->
+
+<table class="current-weather">
+      <tr>
+       <td id="weather">?</td>
+       <td id="temperature">?°</td>
+      </tr>
+
+      <tr>
+       <td id="sunrise">Sunrise</td>
+      </tr>
+
+      <tr>
+      <td id="sunset">Sunset</td>
+      </tr>
+    </table>
+
+    <div id="weather-icon"></div>
+
+    <h1 id="message">Weather app</h1>
+
+    <table class="weekly-weather">
+    <tr>
+        <td id="day-one">Loading...</td>
+    </tr>
+    <tr>
+        <td id="day-two">Loading...</td>
+    </tr>
+    <tr>
+        <td id="day-three">Loading...</td>
+    </tr>
+    <tr>
+        <td id="day-four">Loading...</td>
+    </tr>
+    <tr>
+        <td id="day-five">Loading...</td>
+    </tr>
+</table>
+
+  <script src="../technigo-project-weather-app-main/script.js"></script>
   </body>
 </html>
